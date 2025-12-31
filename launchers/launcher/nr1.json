@@ -1,0 +1,7 @@
+{
+  "schemaType": "LAUNCHER",
+  "id": "nr1-deliaui-launcher",
+  "displayName": "Signal Generator Manager",
+  "description": "For configuring signal data",
+  "rootNerdletId": "nr1-deliaui"
+}

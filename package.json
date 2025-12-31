@@ -1,0 +1,24 @@
+{
+    "private": true,
+    "name": "nr-signal-generator-manager",
+    "version": "1.0.0",
+    "dependencies": {
+        "prismjs": "^1.29.0",
+        "prop-types": "15.7.2",
+        "randomcolor": "^0.6.2",
+        "react": "17.0.2",
+        "react-copy-to-clipboard": "^5.1.0",
+        "react-dom": "17.0.2",
+        "react-jsonschema-form": "^1.8.1",
+        "react-simple-code-editor": "^0.13.0"
+    },
+    "browserslist": [
+        "last 2 versions",
+        "not ie < 11",
+        "not dead"
+    ],
+    "devDependencies": {
+        "pre-commit": "^1.2.2",
+        "uglify-js": "^3.17"
+    }
+}
