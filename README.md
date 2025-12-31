@@ -2,6 +2,7 @@
 
 This NR1 application allows you to configure and model signals to be used by the [signal generator](https://github.com/jsbnr/nr-signal-generator) to simulate production-like signals for testing of alert conditions. Thiss allows you to model signals and configure and test alert strategies without having to rely on real world data. You can also speed up real world data, for instance you can model a days traffic pattern in a ashorter 10-60 minute test to test your alerts will trigger, vastly improving your confidence that alerts will trigger as expeceted.
 
+![Screenshot](screenshot1.png)
 
 ## Installation
 Install like any other NR1 app using the NR1 CLI with a configured default profile:
